@@ -1,0 +1,7 @@
+101|Rahul Patil|85|78|92|88|95
+102|Priya Sharma|91|94|89|96|98
+103|Amit Deshmukh|65|58|72|60|70
+104|Sneha Joshi|45|52|48|60|55
+105|Rohan Kulkarni|35|42|50|38|60
+106|Neha Pawar|78|82|75|80|88
+35|Avinash Shrivastav|99|76|89|99|56
